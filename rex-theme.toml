@@ -1,0 +1,11 @@
+# NocturnalZoneのRexテーマ指定の正本。
+# 出所: dotfiles/.agents/skills/nocturnalzone-managing-rex-settings/config/rex-settings.toml
+# Rexはパレットを名前で選ぶため、色の値はRex側の組み込みパレットが持つ。ここには選ぶ名前だけを書く。
+
+[themes]
+light = "merino-light"
+dark = "neon-arcade"
+
+[appearance]
+# light / dark。適用のたびにその外観へ切り替える。
+mode = "dark"
